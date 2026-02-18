@@ -3,4 +3,4 @@
 Hola Mundo
 
 ### Para mayor información 
-[Escríbame aquí](Contact)
+[Escríbame aquí](https://github.com/IvanReb8/avengers/wiki/Contact)
